@@ -1,3 +1,5 @@
 Welcome to the central-configuration-repository wiki!
 
-[Bulk endpoint](/Bulk-endpoint)
+[Provider endpoint](../Provider-endpoint)
+[Scheduling endpoint](../Scheduling-endpoint)
+[Bulk endpoint](../Bulk-endpoint)
